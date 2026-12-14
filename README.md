@@ -41,3 +41,10 @@ Some of them are on AUR, some are not (or no longer).
   * wrote by myself
   * dependencies adpated from the [feedreader](https://aur.archlinux.org/packages/feedreader) AUR package
 
+* ai-sandbox
+  * wrote by myself
+  * PKGBUILD lives in the project repository (`packaging/`), which is published as-is;
+    the published [AUR repo](https://aur.archlinux.org/packages/ai-sandbox) is kept here as
+    the `ai-sandbox` submodule so the package stays visible from this repo
+  * release notes: https://github.com/renyuneyun/ai-sandbox
+
